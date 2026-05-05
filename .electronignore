@@ -1,0 +1,15 @@
+node_modules
+src
+release
+release-packager
+.git
+.gitignore
+*.md
+*.log
+.vscode
+.idea
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
+postcss.config.js
+tailwind.config.js
